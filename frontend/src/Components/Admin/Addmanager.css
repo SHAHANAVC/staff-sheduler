@@ -1,0 +1,56 @@
+/* Wrapper */
+.manager-wrapper {
+  background-color: #00346B;
+  border-radius: 16px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/* Container */
+.manager-container {
+  max-width: 1100px;
+}
+
+/* Title */
+.manager-title {
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  color: black;
+}
+
+/* Form Section */
+.manager-form-section {
+  display: flex;
+  justify-content: center;
+}
+
+/* Card */
+.manager-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+}
+
+/* Rows */
+.manager-row {
+  margin-bottom: 8px;
+}
+
+/* Form Fields */
+.manager-field label {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Actions */
+.manager-actions button {
+  min-width: 140px;
+}
+
+/* Optional Table Style (renamed) */
+.manager-table {
+  background-color: #cadcfc;
+}
+
+.manager-table td {
+  background-color: #cadcfc;
+}

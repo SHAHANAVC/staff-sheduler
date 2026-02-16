@@ -1,0 +1,18 @@
+.hd1{
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+.mainmanager{
+    background-color:#00346B;
+    border-radius: 16px;
+    /* padding: 20px; */
+    overflow: scroll;
+    width: 1100px;
+}
+.my-table{
+    background-color: #cadcfc;
+}
+.my-table td {
+  background-color: #cadcfc;
+}
